@@ -1,0 +1,19 @@
+MISE EN PLACE DE LA BASE SAFETY
+
+1. Crée un projet Supabase.
+2. Ouvre SQL Editor > New query.
+3. Copie le contenu de supabase-schema.sql et exécute-le.
+4. Dans Authentication > Users, crée ton compte personnel.
+5. Récupère l'UUID de ce compte, puis exécute la commande UPDATE indiquée à la fin du SQL pour lui donner le rôle admin.
+6. Dans Project Settings > API, récupère Project URL et la clé anon/public. La clé service_role reste exclusivement dans les variables d'environnement Netlify.
+7. Active la confirmation d'adresse courriel et configure les modèles d'e-mails.
+8. Crée les buckets Storage : course-media (privé), certificate-files (privé), partner-logos (public), payment-proofs (privé). Ajoute des politiques Storage adaptées avant d'y stocker des documents réels.
+
+VARIABLES NETLIFY (Site configuration > Environment variables)
+SUPABASE_URL = URL du projet
+SUPABASE_ANON_KEY = clé anon/public
+SUPABASE_SERVICE_ROLE_KEY = clé service_role (serveur uniquement, secret)
+SAFETY_SECRET_ADMIN_EMAIL = courriel administrateur (facultatif selon fonctions à venir)
+
+IMPORTANT
+Cette archive ajoute le schéma de base et les règles RLS. Les pages du site ne sont pas encore reliées à ces tables : il faut connecter les formulaires et créer des fonctions serveur pour inscription, facturation, paiement, notation des examens, courriels et émission des certificats. Les paiements ne doivent être marqués payés qu'après confirmation fiable par API/webhook ou validation manuelle documentée par la secrétaire.

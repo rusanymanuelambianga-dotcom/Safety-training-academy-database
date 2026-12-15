@@ -1,0 +1,32 @@
+STRUCTURE DES DONNÉES
+
+Identité et rôles
+- profiles : étudiant, formateur, secrétaire, administrateur.
+
+Catalogue pédagogique
+- categories > courses > modules > lessons
+- quizzes > quiz_questions
+- final_exams > final_exam_questions > exam_attempts
+
+Suivi des étudiants
+- enrollments : formation et parcours (théorie / théorie + pratique)
+- lesson_progress : avancement des leçons
+
+Paiements et certificats
+- invoices : frais d'inscription et de certification
+- payments : méthode, référence, preuve, validation
+- certificates : numéro, type, statut, fichier et jeton de vérification
+
+Communauté et site
+- discussions > discussion_replies
+- partners
+- announcements
+- private_settings : seuil de réussite et paramètres internes
+
+RÈGLES MÉTIER
+- Inscription initiale : 50 000 FCFA.
+- Frais de certification : tarif par formation et parcours, à saisir dans la fiche formation.
+- Examen : seuil interne par défaut 16/20; le calcul doit être effectué dans une fonction serveur qui ne renvoie pas le seuil ni les réponses correctes au navigateur.
+- Certificat : délivrance après complétion du parcours, réussite à l'examen (et validation pratique si parcours pratique), puis paiement de la certification.
+- Paiement succursale : facture en attente, notification secrétaire, vérification humaine, passage à payé seulement après confirmation, reçu/facture imprimable et courriel à l'étudiant.
+- Paiement en ligne : fournisseur de paiement, redirection sécurisée, webhook signé, puis facture acquittée et courriel étudiant.
