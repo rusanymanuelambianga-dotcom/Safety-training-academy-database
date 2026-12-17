@@ -1,10 +1,351 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nos formations | SAFETY Training Academy</title><link rel="stylesheet" href="css/style.css"></head><body><div class="topline">SAFETY TRAINING ACADEMY • FORMATION POUR L'AFRIQUE</div><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">S</span><span><b>SAFETY</b><small>TRAINING ACADEMY</small></span></a><button class="menu-toggle">☰</button><nav id="nav"><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a class="active" href="formations.html">Formations</a><a href="interactions.html">Interactions</a><a href="certifications.html">Certifications</a></nav><a class="btn btn-small btn-orange" href="connexion.html">Espace étudiant</a></header><main class="page-wrap"><span class="eyebrow">CATALOGUE ACADÉMIQUE</span><h1>Choisissez votre domaine de formation.</h1><p class="lead">Ouvrez une catégorie pour consulter les parcours et les compétences visées. Le contenu détaillé des leçons sera ajouté progressivement par l'administrateur.</p><div class="notice"><b>Frais d'inscription : 50 000 FCFA.</b> Les frais de certification varient selon la formation et le parcours choisi.</div>
-<div id="catalogue" class="catalogue">
-<section class="catalog-group" id="conduite"><h2>Formations en conduite</h2><p>Engins de terrassement, engins de chantier et engins de levage.</p><details open><summary>Engins de terrassement</summary><ul><li><a href="cours.html?course=chargeuse">Conduite de chargeuse — compétences de conduite, vérifications et sécurité.</a></li><li><a href="cours.html?course=excavatrice">Conduite d'excavatrice / pelle hydraulique — manœuvres et prévention.</a></li><li><a href="cours.html?course=bulldozer">Conduite de bulldozer — préparation et opérations sécuritaires.</a></li><li><a href="cours.html?course=compacteur">Conduite de compacteur — contrôle et compactage.</a></li></ul></details><details><summary>Engins de levage</summary><ul><li><a href="cours.html?course=grue">Conduite et sécurité des grues.</a></li><li><a href="cours.html?course=chariot">Chariot élévateur — manutention et stabilité des charges.</a></li><li><a href="cours.html?course=nacelle">Nacelles élévatrices — travail en hauteur.</a></li></ul></details></section>
-<section class="catalog-group" id="btp"><h2>Formations BTP</h2><details><summary>Travaux publics et bâtiment</summary><ul><li><a href="cours.html?course=chantier">Sécurité et organisation de chantier.</a></li><li><a href="cours.html?course=terrassement">Travaux de terrassement et tranchées.</a></li><li><a href="cours.html?course=hauteur">Travail en hauteur et prévention des chutes.</a></li></ul></details></section>
-<section class="catalog-group" id="hse"><h2>Formations SST / HSE</h2><details><summary>Santé, sécurité et environnement</summary><ul><li><a href="cours.html?course=sst">Sauveteur secouriste du travail (SST).</a></li><li><a href="cours.html?course=hse">Fondamentaux HSE et analyse des risques.</a></li><li><a href="cours.html?course=incendie">Prévention incendie et évacuation.</a></li></ul></details></section>
-<section class="catalog-group" id="tms"><h2>Formations TMS</h2><details><summary>Troubles musculosquelettiques</summary><ul><li><a href="cours.html?course=tms">Prévention des TMS et ergonomie au poste de travail.</a></li></ul></details></section>
-<section class="catalog-group" id="outillage"><h2>Formations outillages</h2><details><summary>Utilisation des outils et équipements</summary><ul><li><a href="cours.html?course=outils">Utilisation sécuritaire de l'outillage électroportatif.</a></li><li><a href="cours.html?course=maintenance">Inspection et entretien de premier niveau.</a></li></ul></details></section>
-<section class="catalog-group" id="vea"><h2>VEA</h2><details><summary>Vérification des équipements et appareils</summary><ul><li><a href="cours.html?course=vea">Contrôle, vérification et traçabilité des équipements.</a></li></ul></details></section>
-</div><h2>Deux parcours de certification</h2><div class="cards light-cards"><article class="info-card"><h3>Théorie</h3><p>Apprentissage numérique et évaluation théorique. Les frais de certification sont définis pour chaque formation.</p></article><article class="info-card"><h3>Théorie + pratique</h3><p>Apprentissage numérique complété par une séance pratique organisée selon les modalités de SAFETY.</p></article></div><a class="btn btn-orange" href="inscription.html">Commencer mon inscription</a></main><footer><div class="ad-ticker"><b>ANNONCE</b><div id="ad-message">Inscrivez-vous à nos formations.</div></div><div class="footer-bottom">© 2026 SAFETY Training Academy</div></footer><script src="js/app.js"></script><div id="google_translate_element" class="translate-widget"></div><script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:"fr",includedLanguages:"en,fr",layout:google.translate.TranslateElement.InlineLayout.SIMPLE}, "google_translate_element");}</script><script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-</body></html>
+
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>Nos formations | SAFETY Training Academy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .site-header .brand {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .logo-image {
+            display: block;
+            width: auto;
+            height: 58px;
+            max-width: 190px;
+            object-fit: contain;
+        }
+
+        @media (max-width: 700px) {
+            .logo-image {
+                height: 46px;
+                max-width: 155px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="topline">
+        SAFETY TRAINING ACADEMY • FORMATION POUR L'AFRIQUE
+    </div>
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <img
+                src="assets/logo%20safety.png"
+                alt="SAFETY Training Academy"
+                class="logo-image"
+            >
+        </a>
+
+        <button class="menu-toggle" aria-label="Ouvrir le menu">
+            ☰
+        </button>
+
+        <nav id="nav">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">À propos</a>
+            <a class="active" href="formations.html">Formations</a>
+            <a href="interactions.html">Interactions</a>
+            <a href="certifications.html">Certifications</a>
+        </nav>
+
+        <a class="btn btn-small btn-orange" href="connexion.html">
+            Espace étudiant
+        </a>
+
+    </header>
+
+    <main class="page-wrap">
+
+        <span class="eyebrow">CATALOGUE ACADÉMIQUE</span>
+
+        <h1>Choisissez votre domaine de formation.</h1>
+
+        <p class="lead">
+            Ouvrez une catégorie pour consulter les parcours et les
+            compétences visées. Le contenu détaillé des leçons sera
+            ajouté progressivement par l'administrateur.
+        </p>
+
+        <div class="notice">
+            <b>Frais d'inscription : 50 000 FCFA.</b>
+            Les frais de certification varient selon la formation
+            et le parcours choisi.
+        </div>
+
+        <div id="catalogue" class="catalogue">
+
+            <!-- CONDUITE -->
+            <section class="catalog-group" id="conduite">
+
+                <h2>Formations en conduite</h2>
+
+                <p>
+                    Engins de terrassement, engins de chantier
+                    et engins de levage.
+                </p>
+
+                <details open>
+                    <summary>Engins de terrassement</summary>
+
+                    <ul>
+                        <li>
+                            <a href="cours.html?course=chargeuse">
+                                Conduite de chargeuse — compétences de conduite,
+                                vérifications et sécurité.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=excavatrice">
+                                Conduite d'excavatrice / pelle hydraulique —
+                                manœuvres et prévention.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=bulldozer">
+                                Conduite de bulldozer — préparation et
+                                opérations sécuritaires.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=compacteur">
+                                Conduite de compacteur — contrôle et compactage.
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+
+                <details>
+                    <summary>Engins de levage</summary>
+
+                    <ul>
+                        <li>
+                            <a href="cours.html?course=grue">
+                                Conduite et sécurité des grues.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=chariot">
+                                Chariot élévateur — manutention et stabilité des charges.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=nacelle">
+                                Nacelles élévatrices — travail en hauteur.
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+
+            </section>
+
+            <!-- BTP -->
+            <section class="catalog-group" id="btp">
+
+                <h2>Formations BTP</h2>
+
+                <details>
+                    <summary>Travaux publics et bâtiment</summary>
+
+                    <ul>
+                        <li>
+                            <a href="cours.html?course=chantier">
+                                Sécurité et organisation de chantier.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=terrassement">
+                                Travaux de terrassement et tranchées.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=hauteur">
+                                Travail en hauteur et prévention des chutes.
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+
+            </section>
+
+            <!-- SST / HSE -->
+            <section class="catalog-group" id="hse">
+
+                <h2>Formations SST / HSE</h2>
+
+                <details>
+                    <summary>Santé, sécurité et environnement</summary>
+
+                    <ul>
+                        <li>
+                            <a href="cours.html?course=sst">
+                                Sauveteur secouriste du travail (SST).
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=hse">
+                                Fondamentaux HSE et analyse des risques.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=incendie">
+                                Prévention incendie et évacuation.
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+
+            </section>
+
+            <!-- TMS -->
+            <section class="catalog-group" id="tms">
+
+                <h2>Formations TMS</h2>
+
+                <details>
+                    <summary>Troubles musculosquelettiques</summary>
+
+                    <ul>
+                        <li>
+                            <a href="cours.html?course=tms">
+                                Prévention des TMS et ergonomie au poste de travail.
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+
+            </section>
+
+            <!-- OUTILLAGE -->
+            <section class="catalog-group" id="outillage">
+
+                <h2>Formations outillages</h2>
+
+                <details>
+                    <summary>Utilisation des outils et équipements</summary>
+
+                    <ul>
+                        <li>
+                            <a href="cours.html?course=outils">
+                                Utilisation sécuritaire de l'outillage électroportatif.
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="cours.html?course=maintenance">
+                                Inspection et entretien de premier niveau.
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+
+            </section>
+
+            <!-- VEA -->
+            <section class="catalog-group" id="vea">
+
+                <h2>VEA</h2>
+
+                <details>
+                    <summary>
+                        Vérification des équipements et appareils
+                    </summary>
+
+                    <ul>
+                        <li>
+                            <a href="cours.html?course=vea">
+                                Contrôle, vérification et traçabilité des équipements.
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+
+            </section>
+
+        </div>
+
+        <h2>Deux parcours de certification</h2>
+
+        <div class="cards light-cards">
+
+            <article class="info-card">
+                <h3>Théorie</h3>
+
+                <p>
+                    Apprentissage numérique et évaluation théorique.
+                    Les frais de certification sont définis pour
+                    chaque formation.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <h3>Théorie + pratique</h3>
+
+                <p>
+                    Apprentissage numérique complété par une séance
+                    pratique organisée selon les modalités de SAFETY.
+                </p>
+            </article>
+
+        </div>
+
+        <a class="btn btn-orange" href="inscription.html">
+            Commencer mon inscription
+        </a>
+
+    </main>
+
+    <footer>
+
+        <div class="ad-ticker">
+            <b>ANNONCE</b>
+            <div id="ad-message">
+                Inscrivez-vous à nos formations.
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 SAFETY Training Academy
+        </div>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+
+    <div id="google_translate_element" class="translate-widget"></div>
+
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: "fr",
+                includedLanguages: "en,fr",
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, "google_translate_element");
+        }
+    </script>
+
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
